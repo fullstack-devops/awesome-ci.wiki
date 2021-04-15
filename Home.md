@@ -1,14 +1,11 @@
-Welcome to the awesome-ci wiki!
+## Welcome to the awesome-ci wiki!
 
-or your CI Pipeline
+### Notice:
 
-- [GitHub Actions](examples/GitHub_Actions.md)
-- Jenkins Pipeline (coming soon)
-- GitLab CI (coming soon)
+Every command that you can use is in the sidebar under commands. All options are listed there.
 
-### Supported commands
+If you need an example for your pipeline you can find it in the sidebar under the tab examples.
 
-To Print all available by calling `awesome-ci -help` 
 
 ### Requiered and optional environment variables
 
