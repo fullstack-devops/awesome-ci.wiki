@@ -1,5 +1,3 @@
-# Using awesome-ci in GitHub Actions
-
 ## Table of Contents
 - [Examples](#examples)
   - [Build and publish npm packages](#build-and-publish-npm-packages)
