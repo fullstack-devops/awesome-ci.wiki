@@ -1,9 +1,6 @@
-## Table of Contents
 - [Examples](#examples)
   - [Build and publish npm packages](#build-and-publish-npm-packages)
   - [Build and upload a go project](#build-and-publish-npm-packages)
-
-## Examples
 
 
 ### Build and publish npm packages
